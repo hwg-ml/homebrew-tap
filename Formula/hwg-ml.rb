@@ -1,25 +1,25 @@
 class HwgMl < Formula
   desc "HWG course materials, projects and submissions"
   homepage "https://github.com/hwg-ml/cli"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hwg-ml/cli/releases/download/v0.2.0/hwg-ml-aarch64-apple-darwin.tar.xz"
-      sha256 "849b5ddd2a875fd47a2942af7785ddf9661e8b07f7e1822c51c523d6ca3dc507"
+      url "https://github.com/hwg-ml/cli/releases/download/v0.2.1/hwg-ml-aarch64-apple-darwin.tar.xz"
+      sha256 "a713b21177a76999af603d6d5ef283b07b41be1b8577eddfb71d906bd21b13fa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hwg-ml/cli/releases/download/v0.2.0/hwg-ml-x86_64-apple-darwin.tar.xz"
-      sha256 "08187859ee2330cf22abf57d27ecffdbaf7a8e59e866830ce70a7d4db6a8c038"
+      url "https://github.com/hwg-ml/cli/releases/download/v0.2.1/hwg-ml-x86_64-apple-darwin.tar.xz"
+      sha256 "7c70a4eb4c09227f0519a85848d86400e05a478420fdc00d8fdd83773c5807ec"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hwg-ml/cli/releases/download/v0.2.0/hwg-ml-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0be92e4652f798c44ebcbf6a1f2036021423f91915873bf64bf990e54304417b"
+      url "https://github.com/hwg-ml/cli/releases/download/v0.2.1/hwg-ml-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7d151daa9cca141bf4414cd7de81a90166984af975de703045d4867e2fe61cc5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hwg-ml/cli/releases/download/v0.2.0/hwg-ml-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "1a4563b62aca03489403dec350a204bf2366c8f68d7f701799df96df5b80e5f4"
+      url "https://github.com/hwg-ml/cli/releases/download/v0.2.1/hwg-ml-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a9b4631f65ffd3705eeed2c25c48c27f7d1a3e9137b098ed0de569d723e33d86"
     end
   end
 
